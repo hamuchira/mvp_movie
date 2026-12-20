@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>🏆 2026年動画MVP投票｜もっと!はむチラ長屋ch.</title>
-  <meta name="description" content="はむチラ長屋ch. 2026年MVP投票。通常動画3票＋しゅくれの部屋3票まで。" />
+  <meta name="description" content="もっと!はむチラ長屋ch. 2026年動画MVP投票。2026年に配信した通常動画から3票まで投票できます。" />
   <link rel="icon" type="image/png" href="favicon.png">
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
@@ -34,7 +34,7 @@
       <div class="bg-white rounded-2xl shadow-lg p-6 mb-6">
         <p class="text-gray-700 mb-2">
           今年もたくさんの動画をご視聴いただきありがとうございました!<br />
-          2025年に配信した動画の中から、あなたのお気に入りをぜひ教えてください!
+          2026年に配信した動画の中から、あなたのお気に入りをぜひ教えてください!
         </p>
         <p class="text-orange-600 font-semibold text-sm mb-4">
           ✨ 投票すると抽選くじが手に入ります！年末のわくわくお楽しみに、ぜひ挑戦してみてください！
@@ -42,7 +42,7 @@
         <div class="grid md:grid-cols-2 gap-4">
           <div class="bg-yellow-50 rounded-xl p-4 text-left">
             <h3 class="font-bold text-yellow-600 mb-2">📅 投票期間</h3>
-            <p class="text-sm text-gray-700">2025年10月25日(土)～11月9日(日)</p>
+            <p class="text-sm text-gray-700">2026年12月20日(日)～12月27日(日)</p>
           </div>
           <div class="bg-pink-50 rounded-xl p-4 text-left">
             <h3 class="font-bold text-pink-600 mb-2">🎊 結果発表</h3>
@@ -55,30 +55,6 @@
     <!-- 投票フォーム -->
     <section class="bg-gradient-to-r from-orange-50 to-pink-50 rounded-2xl p-6 mb-8 shadow-lg">
       <h3 class="text-2xl font-bold text-gray-800 mb-6 text-center">投票フォーム</h3>
-
-      <!-- しゅくれの部屋 -->
-      <div class="bg-white rounded-xl p-6 mb-4">
-        <h4 class="text-lg font-bold text-pink-600 mb-3">🎀 しゅくれの部屋(3票まで)</h4>
-        
-        <div class="text-center mb-3">
-          <button id="btnToggleShukure" type="button"
-                  class="w-full bg-pink-100 hover:bg-pink-200 rounded-lg py-4 px-6 transition flex items-center justify-center gap-3 font-semibold text-pink-700">
-            <span>しゅくれの部屋一覧を開く</span>
-            <span id="chevShukure" class="text-2xl">▼</span>
-          </button>
-        </div>
-        
-        <div class="text-sm text-gray-700 mb-3">
-          選択済み: <span id="shukureCount" class="font-bold text-pink-600">0/3票</span>
-          <div id="shukureList" class="mt-1 text-xs hidden"></div>
-        </div>
-
-        <!-- しゅくれの部屋一覧（トグル） -->
-        <div id="panelShukure" class="hidden mt-4 border-t-2 border-pink-100 pt-4">
-          <div id="shukureVideoList" class="space-y-2 max-h-96 overflow-y-auto pr-1"></div>
-          <div class="text-xs text-gray-400 mt-2">※ 一覧内をスクロールできます</div>
-        </div>
-      </div>
 
       <!-- 通常動画 -->
       <div class="bg-white rounded-xl p-6 mb-4">
@@ -131,8 +107,57 @@
             <span>🎬</span>
             <span>後日YouTube動画で当選発表</span>
           </div>
+          <div class="flex items-start gap-2">
+            <span>🎁</span>
+            <a href="#prizes" class="text-orange-600 font-semibold underline">景品はこちら（ページ下）</a>
+          </div>
         </div>
       </div>
+    </section>
+
+    <!-- 景品紹介 -->
+    <section id="prizes" class="bg-gradient-to-br from-yellow-50 to-orange-50 rounded-2xl p-6 mb-8 shadow-lg border-2 border-yellow-200">
+      <h3 class="text-2xl font-bold text-gray-800 mb-2 text-center">🎁 はむチラ年末ジャンボ 景品</h3>
+      <p class="text-sm text-gray-600 text-center mb-6">ハンドルネームを入れて投票すると抽選番号がもらえます！</p>
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <div class="bg-white rounded-xl shadow p-4 flex flex-col">
+          <div class="text-center mb-3"><span class="inline-block bg-yellow-500 text-white font-bold px-4 py-1 rounded-full">1等</span></div>
+          <div class="aspect-square w-full rounded-lg overflow-hidden bg-gray-100 mb-3 flex items-center justify-center">
+            <img src="prize1.jpg" alt="1等 VOGRACEコラボグッズ3点セット" class="w-full h-full object-cover"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="flex-col items-center justify-center text-gray-400 text-xs text-center p-4" style="display:none;">
+              <div class="text-4xl mb-2">🥇</div><div>写真: prize1.jpg</div><div>推奨 800×800px</div>
+            </div>
+          </div>
+          <p class="font-bold text-gray-800 text-center">VOGRACEコラボグッズ3点セット<br><span class='text-xs font-normal text-gray-500'>シャカシャカアクキー・2WAYトートバッグ・シール帳</span></p>
+          <p class="text-sm text-orange-600 font-semibold text-center mt-1">1名様</p>
+        </div>
+        <div class="bg-white rounded-xl shadow p-4 flex flex-col">
+          <div class="text-center mb-3"><span class="inline-block bg-gray-400 text-white font-bold px-4 py-1 rounded-full">2等</span></div>
+          <div class="aspect-square w-full rounded-lg overflow-hidden bg-gray-100 mb-3 flex items-center justify-center">
+            <img src="prize2.jpg" alt="2等 シールセット" class="w-full h-full object-cover"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="flex-col items-center justify-center text-gray-400 text-xs text-center p-4" style="display:none;">
+              <div class="text-4xl mb-2">🥈</div><div>写真: prize2.jpg</div><div>推奨 800×800px</div>
+            </div>
+          </div>
+          <p class="font-bold text-gray-800 text-center">シールセット</p>
+          <p class="text-sm text-orange-600 font-semibold text-center mt-1">2名様</p>
+        </div>
+        <div class="bg-white rounded-xl shadow p-4 flex flex-col">
+          <div class="text-center mb-3"><span class="inline-block bg-amber-700 text-white font-bold px-4 py-1 rounded-full">3等</span></div>
+          <div class="aspect-square w-full rounded-lg overflow-hidden bg-gray-100 mb-3 flex items-center justify-center">
+            <img src="prize3.jpg" alt="3等 ジュエルアクリル" class="w-full h-full object-cover"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="flex-col items-center justify-center text-gray-400 text-xs text-center p-4" style="display:none;">
+              <div class="text-4xl mb-2">🥉</div><div>写真: prize3.jpg</div><div>推奨 800×800px</div>
+            </div>
+          </div>
+          <p class="font-bold text-gray-800 text-center">ジュエルアクリル<br><span class='text-xs font-normal text-gray-500'>※デザインはランダムでお届けします</span></p>
+          <p class="text-sm text-orange-600 font-semibold text-center mt-1">3名様</p>
+        </div>
+      </div>
+      <p class="text-xs text-gray-500 text-center mt-4">※ 当選番号は年末のYouTube動画で発表します</p>
     </section>
 
     <!-- フッター -->
@@ -185,195 +210,127 @@
 
   <script>
     // --- CSV データ ---
-    const regularCsvData = `1,【迎春初回し】あけましておめでとうございます2025～ジャンガリアンハムスター,https://youtu.be/-lsuG1TtOXQ,2025-01-01
-2,【生後20日目】初お掃除のわちゃわちゃタイム～ジャンガリアンハムスター,https://youtu.be/iCmGaaAP-00,2025-01-05
-3,【生後21日目】可愛さの破壊力～ジャンガリアンハムスター,https://youtu.be/aUi47zjbhSI,2025-01-08
-4,【生後22日目】初キャベツと毛並みが悪い理由,https://youtu.be/RUFK42nqQms,2025-01-12
-5,【プレミア配信】はむはむレース予選、1/18 21:00～始まります,https://youtu.be/jKTum3Z1yRs,2025-01-14
-6,【祝！ハーフバースデー】生後半年の様子と体重測定～ジャンガリアンハムスター,https://youtu.be/-jWzFlf2bjY,2025-01-15
-7,【プレミア配信】最速のハムは誰！？はむはむレース2025予選～20匹のジャンガアンハムスター（プレゼントのお知らせも）,https://youtu.be/DPevq-UqifA,2025-01-18
-8,【ここで一句】ぺしゃけつ振り返れば○○○,https://youtu.be/qoBO1ZNwxAU,2025-01-21
-9,こどおば卒業～ジャンガリアンハムスターの仲良し母娘,https://youtu.be/MzW0cYI0Kqs,2025-01-22
-10,【最後の砦】もふもふ3兄弟は永遠に～ジャンガリアンハムスター,https://youtu.be/eKkx9IvA2vc,2025-01-26
-11,【赤ちゃん生後23～24日目】ママの独壇場ですが、何か？～ジャンガリアンハムスター,https://youtu.be/OHDxjuwPYGo,2025-01-29
-12,仲良し3色母娘、解散！別居したのは誰？～ジャンガリアンハムスター,https://youtu.be/CeWuBzPiLcE,2025-02-02
-13,仲良し兄弟姉妹の恵方巻きごっこ～ジャンガリアンハムスター,https://youtu.be/li-fDec7YBM,2025-02-05
-14,【あと3日】はむはむレース頂上決戦まで、あと3日！2/8(土)21:00～、ついに決着！,https://youtu.be/uweTI70ASP0,2025-02-05
-15,【プレミア配信】はむはむレース2025頂上決戦～最速のハムスターは誰！？～ジャンガリアンハムスター,https://youtu.be/GFe60ixNM20,2025-02-08
-16,【難航するお見合い】つかめない！おちり！～ジャンガリアンハムスター,https://youtu.be/OgArBquzM1Q,2025-02-12
-17,【祝！1歳半】2兄弟4姉妹のバースデー～ジャンガリアンハムスター,https://youtu.be/pPhn1pokBzU,2025-02-16
-18,【生後25日目①】衝撃！ビフォアアフター～毛並み、蘇る～ジャンガリアンハムスター,https://youtu.be/RGibMv5dc_4,2025-02-19
-19,お迎え！？ブラウニーがいっぱい～ジャンガリアンハムスター,https://youtu.be/MnSYTQP2E_w,2025-02-23
-20,【ハムスターのお見合い】つかんだ、おちり！～ジャンガリアンハムスター,https://youtu.be/uRkC5X39GfE,2025-02-26
-21,お見合い？バトル？掴みたい、掴めないおちり～ジャンガリアンハムスター,https://youtu.be/ByUrCRf2cDw,2025-02-28
-22,【ハムスターお見合い】最後の切り札、真打ち登場！？～ジャンガリアンハムスター,https://youtu.be/H5Q9Nw-djCc,2025-03-02
-23,はむチラチャレンジを復習しよう！～ジャンガリアンハムスター,https://youtu.be/fnTG7xWhxAc,2025-03-03
-24,【ハムスターのお見合い】おちりを掴んだその先へ～トリュフ編②～ジャンガリアンハムスター,https://youtu.be/7fmOp2BAHk8,2025-03-05
-25,【プレミア配信】気絶祭り！？お兄ちゃんが大人になった日～ジャンガリアンハムスターのお見合い,https://youtu.be/mG9LoOXJ1lY,2025-03-08
-26,【生後25日目②】毛並み復活！可愛すぎる記念撮影～ジャンガリアンハムスター,https://youtu.be/LSL85iM9WQA,2025-03-12
-27,【トリュフママの赤ちゃん】生後0～1日、何匹産まれた？～ジャンガリアンハムスター,https://youtu.be/oljPFf9dydw,2025-03-14
-28,【アマレッティのお見合い】ハムスターに相性はある？ヤバさに震える男たち～ジャンガリアンハムスター,https://youtu.be/7viowCDqrsw,2025-03-16
-29,【トリュフママの赤ちゃん】生後2～3日、地下室保育がはじまった！～ジャンガリアンハムスター,https://youtu.be/ztnc5HKUT7o,2025-03-18
-30,生きて～生を手放さない強さ～ジャンガリアンハムスター,https://youtu.be/QdRNaask404,2025-03-19
-31,【トリュフママの赤ちゃん】生後4日目、早くもへろへろ！？子育ては大変だ～毛色考察～ジャンガリアンハムスター,https://youtu.be/mcZgBCNrEk4,2025-03-23
-32,【お迎え】レアカラー祭り～ジャンガリアンハムスター,https://youtu.be/smQosbPDu3c,2025-03-26
-33,【トリュフママの赤ちゃん】生後5日目、ころころ赤ちゃん全員丸見え！～ジャンガリアンハムスター,https://youtu.be/U_dHBanGCa8,2025-03-29
-34,【トリュフママの赤ちゃん】生後6日目、集めても集めても零れ出る赤ちゃん～ジャンガリアンハムスター,https://youtu.be/J9GbxW_AsuY,2025-03-30
-35,【トリュフママの赤ちゃん】生後7日目、大叔父と毛色比較してみた！～ジャンガリアンハムスター,https://youtu.be/lUrNMwFF0U0,2025-04-02
-36,【プレミア配信】ハムスターの赤ちゃん＆レアカラー4匹の命名式（生後20日目）～ジャンガリアンハムスター,https://youtu.be/lUQB0xlabIA,2025-04-12
-37,【トリュフママの赤ちゃん】生後8日目、ママに異変！何が起きた？～ジャンガリアンハムスター,https://youtu.be/oJYD4e1JryU,2025-04-13
-38,元気がない。ひとりぼっちのお兄ちゃん～ジャンガリアンハムスター,https://youtu.be/_3Tuo_4oYpc,2025-04-20
-39,【絵本】お兄ちゃんとまた会える日まで～史上？最高の仲良し兄弟カフェモカとすふれ～,https://youtu.be/atOh2JfLRFc,2025-04-23
-40,【トリュフママの赤ちゃん】生後9日目、ぱいこ、はじめての大冒険～ジャンガリアンハムスター,https://youtu.be/JQowmWoSvQs,2025-04-27
-41,【トリュフママの赤ちゃん】生後10日目、まさかの爆速"開眼"記録！～ジャンガリアンハムスター,https://youtu.be/JV73rnH99-U,2025-04-30
-42,【小動物のおやつ】charm小石川店に行ってきました！～ジャンガリアンハムスター,https://youtu.be/Pf-jICurIk0,2025-05-04
-43,【トリュフママの赤ちゃん】生後11日目、史上最短で〇〇達成！？～ジャンガリアンハムスターの赤ちゃん,https://youtu.be/HStt54_DUNo,2025-05-07
-44,コレットママの赤ちゃん【生後26日目】赤ちゃんのわちゃわちゃタイム～ジャンガリアンハムスター,https://youtu.be/N3iMfBY5uZ8,2025-05-11
-45,【ゆるっと近況報告】はむはむ総選挙2025とハムスターとイベント（ローデンツ）新グッズと～ジャンガリアンハムスター,https://youtu.be/4sJnuctUXkI,2025-05-14
-46,【プレミア公開】はむはむ総選挙2025～推しハムはどの子？全71匹のハムスターがエントリー！推しハム応援日和,https://youtu.be/Zu9yPqCNoDk,2025-05-17
-47,実話【ジャンガリアンの絵本】つよがりハムスター「らすく」の小さくて大きな一歩【感動ストーリー】,https://youtu.be/GdS7L1EFyMo,2025-05-19
-48,推しハムスターは何位！？プレミア投票の結果発表～はむはむ総選挙2025～ジャンガリアンハムスター,https://youtu.be/1Meu1JHCpUk,2025-05-21
-49,コレットママの赤ちゃん【生後27～28日目】赤ちゃんとママ、整列～ジャンガリアンハムスター,https://youtu.be/KsGGu2jhw7w,2025-05-25
-50,実話風【ジャンガリアンの絵本】ゆらゆらのベニエと風になったトリュフ【感動ストーリー】,https://youtu.be/Db7o6HrbRVI,2025-05-26
-51,【トリュフママの赤ちゃん 】生後12日目、ママ乳腺炎の容態は!?～ジャンガリアンハムスター,https://youtu.be/WWt_jTOpjQ0,2025-05-28
-52,実話風【ジャンガリアンの絵本】ソイラテのおよめさんさがし,https://youtu.be/Zs7x4u2Dy0k,2025-05-31
-53,ハムスターの自然な毛色を撮りたい！ハムスター撮影の裏側,https://youtu.be/JRgzkxrrkWo,2025-06-01
-54,【トリュフママの赤ちゃん】手乗りデビュー！生後12日目②の"ちびっこ祭り"～ジャンガリアンハムスター,https://youtu.be/gKXE3CY88Zg,2025-06-04
-55,ピントが合わない！？ハムスターがちゃんと撮れるカメラ選び【ハムスター撮影】,https://youtu.be/iXs8qdwi0Pk,2025-06-08
-56,【トリュフママの赤ちゃん】生後13日目、はじめての"部屋んぽ探検隊"！～ジャンガリアンハムスター,https://youtu.be/sEVYYK6pOjg,2025-06-11
-57,【育児8選】ハムスターのママ、育児の個性が全然違う！気になるママ＆育児法はどれ？,https://youtu.be/DDOpRC9BRK8,2025-06-15
-58,【トリュフママの赤ちゃん】可愛すぎる6兄妹が初整列！？生後14日目の奇跡～ジャンガリアンハムスター,https://youtu.be/4H805OTZX_s,2025-06-18
-59,【トリュフママの赤ちゃん】生後14日目② はじめての"手乗り大集合"！わちゃわちゃ大興奮～ジャンガリアンハムスター,https://youtu.be/2qgvkdgC_dQ,2025-06-22
-60,【4兄弟】ついに別居危機？関係性に変化が…悩みが尽きません～ジャンガリアンハムスター,https://youtu.be/M2_3aVFBknQ,2025-06-22
-61,【ブラウニーのお見合い】分家計画リスタート！30分の決戦～希代の○○○誕生,https://youtu.be/GgKHeUQVvfE,2025-06-25
-62,【実食レビュー】ヘルシーなおやつ、チモシークッキー～charm小石川店に行ってきました！,https://youtu.be/QphLN8j8fVs,2025-07-02
-63,その子、本当にジャンガリアン？毛色でわかる？純血とハイブリッドの真実！,https://youtu.be/W-lx7N3qz1I,2025-07-06
-64,【祝1歳】七夕ベイビー、成長の記録 ～ジャンガリアンハムスター,https://youtu.be/2rZCJeVYFRs,2025-07-07
-65,それぞれの体調不良について～ジャンガリアンハムスター,https://youtu.be/-bAoA4CuCVk,2025-07-09
-66,【プレミア公開】結果発表！はむはむ総選挙2025～総勢71匹の頂点に立ったのは誰！？推しハムの運命は…！,https://youtu.be/68INQahmpUs,2025-07-12
-67,【ブラウニーとこったのお見合い】シゴデキ男子と新卒社員～ジャンガリアンハムスター,https://youtu.be/I6K_khVgrw0,2025-07-16
-68,【こった＆リコッタのお見合い】僕には無理ゲーです＆4兄弟に関するお知らせ～ジャンガリアンハムスター,https://youtu.be/ogdMmpLQvIc,2025-07-20
-69,【ジャンガリアンの毛色のヒミツ】赤ちゃんは何色？毛色予想から分かる遺伝子の仕組み～ジャンガリアンハムスター,https://youtu.be/N88T0pNFU8c,2025-07-23
-70,実話風【ジャンガリアンの絵本】まいごのいっぷん～ジャンガリアンハムスター,https://youtu.be/arBMGPgSB4U,2025-07-24
-71,父と同じ病気でーー、母の元へ。2匹のハムスターとお別れしました～ジャンガリアンハムスター,https://youtu.be/ZhEwSqNlTMU,2025-07-27
-72,その命消えるまで、ずっとそばで～眠るように穏やかに～ジャンガリアンハムスター,https://youtu.be/2UujNsw8Rl8,2025-07-30
-73,生後0～1日目【ぱんけーきの赤ちゃん】初の○○誕生！？赤ちゃん産みました！,https://youtu.be/_trqM1_XM6E,2025-08-03
-74,生後0～1日目【リコッタの赤ちゃん】難産、そして育児放棄･･･？～ジャンガリアンハムスター,https://youtu.be/c2Z2fxNrEcE,2025-08-06
-75,生後2～5日目【ぱんけーきの赤ちゃん】ママ、お子さん引きずってますよ～ジャンガリアンハムスター,https://youtu.be/YKdWdMo0Bd8,2025-08-10
-76,生後2～4日目【リコッタママの赤ちゃん】新事実発覚！ママの毛色は○○○～運び屋ママの子育て～ジャンガリアンハムスター,https://youtu.be/qmGBbk9Pr68,2025-08-13
-77,【総勢12匹による大抽選会】おちり豊作！はむはむ総選挙2025プレゼント企画～ジャンがリアンハムスター,https://youtu.be/McLO_sqssAM,2025-08-17
-78,生後6～8日目【ぱんけーきの赤ちゃん】問題児ちゃんvs運搬スキル皆無ママ！零れ出した赤ちゃんに、運搬ママ悪戦苦闘,https://youtu.be/MSVckbnZ-fI,2025-08-20
-79,生後5～7日目【リコッタママの赤ちゃん】赤ちゃん落ちてるー！早くも毛色判明！？～ジャンガリアンハムスター,https://youtu.be/jNpQR0CE-MQ,2025-08-24
-80,【お迎え第1弾】レアカラーの新しい子をお迎えしていました～ジャンガリアンハムスター,https://youtu.be/gvM6DDAHTS8,2025-08-25
-81,【お迎え第2弾】フォレと一緒に、レアカラーのジャンガリアンを新しくお迎えしていました～ジャンガリアンハムスター,https://youtu.be/B0odXoFyZGk,2025-08-26
-82,生後9日目【ぱんけーきの赤ちゃん】赤ちゃん悲鳴祭り～ジャンガリアンハムスター,https://youtu.be/l9BkDXscFGI,2025-08-27
-83,実話風【ジャンガリアンの絵本】また夏がくるたび（史上最高？の仲良し兄弟）～ジャンガリアンハムスター,https://youtu.be/5J6H2C9r5Q8,2025-08-28
-84,【お迎え（第3弾）】美味しそうなジャンガリアンハムスター,https://youtu.be/64uMwDHP8M8,2025-08-31
-85,【プレミア配信】赤ちゃん9匹の命名式～ジャンガリアンハムスター,https://youtu.be/9Resv9EbrNE,2025-09-03
-86,生後8～9日目【リコッタの赤ちゃん】まだ色々心配･･･でも、ママとしてついに覚醒！？～ジャンガリアンハムスター,https://youtu.be/aH6y0uCp8ug,2025-09-07
-87,生後10日目①【ぱんけーきの赤ちゃん】母、発狂～赤ちゃんの脱走が止まらない！,https://youtu.be/X6IltWqUb3c,2025-09-10
-88,生後31＆33日目【巣分け前夜～巣分け】息子を連れていかないで（ぱんけーきママ＆リコッタママ）～ジャンガリアンハムスター,https://youtu.be/zuo-OcmIS70,2025-09-14
-89,生後10～11日目【リコッタママの赤ちゃん】頭突き大好き、やんちゃな赤ちゃん～ジャンガリアンハムスター,https://youtu.be/RuBobm452OU,2025-09-17
-90,生後10日目②【ぱんけーきママ】ママに反旗を翻す赤ちゃん、進軍開始。悪い子ハンターぱんけーきママはどう戦うのか･･･！？～ジャンガリアンハムスター,https://youtu.be/lmS-nFG_U20,2025-09-21
-91,ハッピーバースデー！【ハーフ＆1歳＆1歳半】～ジャンガリアンハムスター,https://youtu.be/B7dz52yUFZI,2025-09-24
-92,【ハムスターの病気】ホワイトモカがぱるふぇパパに命を救われたお話～肺疾患、心疾患,https://youtu.be/j1EAglgHTrw,2025-09-28
-93,生後12日目【リコッタ赤ちゃん】開眼と斜頸発覚！？心配ごとだらけのハムスター～ジャンガリアンハムスター,https://youtu.be/p8TZIXyCULM,2025-10-01
-94,【秋仕様になりました】エステの秋、ダイエットの秋、食欲の秋･･･,https://youtu.be/aSNY1IVvyaI,2025-10-04
-95,生後11日目①【ぱんけーきママ】赤ちゃん大漁に漏れてますよ～ジャンガリアンハムスター,https://youtu.be/rDKicfxlxkA,2025-10-05
-96,生後13日目【リコッタの赤ちゃん】歩いた･･･！ようやく一安心～ジャンガリアンハムスター,https://youtu.be/DWcs0XqOFUY,2025-10-08
-97,生後11日目②【ぱんけーきの赤ちゃん】充電してからママ復活！まだ諦めないママ～ジャンガリアンハムスター,https://youtu.be/g0S7stXp_qE,2025-10-12
-98,【リコッタ赤ちゃん】生後14日目、手乗り！～ジャンガリアンハムスター,https://youtu.be/_9gd2Yk34uY,2025-10-15
-99,【ペレット11選】ジャンガリアンの年齢別ご飯ガイド～ジャンガリアンハムスター,https://youtu.be/hNfXo8QaP4Q,2025-10-19
-100,【祝2歳】強がりなビビり散らかしハムスターが4回の危機的状況を乗り越え、2歳になりました～ジャンガリアンハムスター,https://youtu.be/D39vbi7-LYc,2025-10-22`;
-
-    const shukureCsvData = `1,①大きく強くなりたいハムスター,フラン,https://youtu.be/K_QorPF9vJo,Sep 1 2023
-2,②リア充になりたいハムスター,すこーん,https://youtu.be/dnMlmwOfEkI,Sep 8 2023
-3,③弟が可愛すぎるお兄ちゃんハムスター,カフェモカ,https://youtu.be/_SSIjewVCfI,Sep 15 2023
-4,④注目されたいハムスター,わっふる,https://youtu.be/Dh882ZjCLy8,Sep 22 2023
-5,⑤お笑い担当を脱却したいハムスター,ブリュレ,https://youtu.be/XPzVxdFMpj4,Sep 29 2023
-6,⑥ハム界の平和を守りたいハムスター,ぷらちな,https://youtu.be/TAeqL3WUWWM,Oct 6 2023
-7,⑦名を受け継ぎたいハムスターと思春期の娘ハムスター,びち太,https://youtu.be/5bsxRq52FKo,Oct 13 2023
-8,⑧眠くて仕方がないハムスター,おはぎ,https://youtu.be/CFZUbF8-rms,Oct 20 2023
-9,⑨はむすび戦隊に入隊したいハムスター,すふれ,https://youtu.be/XJ2SeeP2v00,Oct 27 2023
-10,【10】パパが恥ずかしいハムスター,ソイラテ,https://youtu.be/b-9A_yGoyiA,Nov 3 2023
-11,【11】真の姿が受け入れられないハムスター,ふぉんでゅ,https://youtu.be/pflpWukhSyM,Nov 10 2023
-12,【12】弟が可愛すぎて夜も眠れないハムスター,カフェモカ,https://youtu.be/cA_rCkZIhkQ,Nov 17 2023
-13,【13】区別をつけたいハムスター,アフォガート,https://youtu.be/7JOTkvStSPA,Nov 24 2023
-14,【14】体型が気になるハムスター,かぬれ,https://youtu.be/uWz_CqxCvjY,Dec 1 2023
-15,【15】掃除されたくないハムスター,びち太,https://youtu.be/jjgJFz8rXlQ,Dec 8 2023
-16,【16】改名したいハムスター,でぶた,https://youtu.be/vN9wVLIPYJg,Dec 15 2023
-17,【17】隣ハムがちゃに失敗したハムスター,ロッシェ,https://youtu.be/vGf9jKbNloU,Dec 22 2023
-18,【18】娘たちの将来が心配なハムスター,フィナンシェ,https://youtu.be/E1RGr3F2E8Y,Jan 5 2024
-19,【19】アイプチしたいハムスター,ぴち子,https://youtu.be/LV0EBCLn-7I,Jan 12 2024
-20,【20】キャーキャー言われたいハムスター,とるて,https://youtu.be/6cWuOI_WalU,Jan 19 2024
-21,【21】弟を独り占めしたいハムスター,カフェモカ,https://youtu.be/k3e8dtGRd7E,Jan 26 2024
-22,【22】イケメン高身長と結婚したいハムスター,のえる,https://youtu.be/hX7jjpuobfk,Feb 2 2024
-23,【23】まんまるふわふわボディに誇りを持つハムスター,フィナンシェ,https://youtu.be/yBRGhlMJ4q8,Feb 9 2024
-24,【24】アイドルを目指してるハムスター,ふろまーじゅ,https://youtu.be/UpY4PRJYl4k,Feb 16 2024
-25,【25】若い頃に戻りたいハムスター,さぷれ,https://youtu.be/4TP-dGiVWHk,Feb 23 2024
-26,【26】ハムスターじゃないと言い張るハムスター,えくれあ,https://youtu.be/yQdgkB-HLL8,Mar 1 2024
-27,【27】憧れのあのハムになりたいハムスター,かすてら,https://youtu.be/bJyd2KMWkKM,Mar 8 2024
-28,【28】口がひん曲がってるハムスター,すこーん,https://youtu.be/N9oDmW3D_B8,Mar 15 2024
-29,【29】孫娘にも負けてお手上げ状態のハムスター,すふれ,https://youtu.be/Ganyq_6lFGE,Mar 29 2024
-30,【30】はむすびを主張するハムスター,カフェモカ,https://youtu.be/DpuK3IEsNog,Apr 5 2024
-31,【31】娘の非行を嘆くハムスター,ソイラテ,https://youtu.be/3UO9YvccwLU,Apr 12 2024
-32,【32】痩せすぎて空を飛べそうなハムスター,フィナンシェ,https://youtu.be/7ljg9njAOBQ,Apr 19 2024
-33,【33】色白になりたいハムスター,すもあ,https://youtu.be/6tZyuNTKH5s,Apr 26 2024
-34,【34】変ハム道を究めたいハムスター,ぱるふぇ,https://youtu.be/82m6msDlkzs,May 3 2024
-35,【35】赤ちゃんの作り方を知りたいハムスター,ぴち子,https://youtu.be/9dSxqGrn_Oc,May 10 2024
-36,【36】妹が可愛くなくてムカついてるハムスター,しゅぜっと,https://youtu.be/bZzxh3SCiOY,May 24 2024
-37,【37】強さをアピールするハムスター,らすく,https://youtu.be/MYUXeHA200E,May 31 2024
-38,【38】とある議題について話し合いたいハムスター,カフェモカ,https://youtu.be/GXSlZLcjBqs,Jun 14 2024
-39,【39】増えるフタパカ族に困っちゃうハムスター,しゅぜっと,https://youtu.be/zxEVq2ocbOg,Jun 21 2024
-40,【40】激太りに戸惑うハムスター,コレット,https://youtu.be/kZC6F-5oAIk,Jul 5 2024
-41,【41】ママの目を覚ましたいハムスター,まどれーぬ,https://youtu.be/Eu_JW5LJyoY,Jul 12 2024
-42,【42】初めての育児に悩むハムスター,コレット,https://youtu.be/El1TJgb9r5I,Jul 19 2024
-43,【43】転生した件について話したいハムスター,カフェモカ,https://youtu.be/T7LyJiIRFzc,Jul 26 2024
-44,【44】おちりが魅力的なハムスター,すこーん,https://youtu.be/2vuk3-1DxgU,Aug 2 2024
-45,【45】ぷるぷるしちゃう子誰ですか？なハムスター,かぬれ,https://youtu.be/6f937THIEKw,Aug 9 2024
-46,【46】変ハム増殖を嘆くハムスター,ぷらちな,https://youtu.be/bd1l_6tn644,Aug 16 2024
-47,【47】妹を労いたいハムスター,ソイラテ,https://youtu.be/UaE48WAGPCI,Aug 30 2024
-48,【48】整形したいハムスター,ぱるふぇ,https://youtu.be/COmPpdm5TjA,Sep 6 2024
-49,【49】狭間世代に悩むハムスター,すもあ,https://youtu.be/Ig9XN7u41sI,Sep 27 2024
-50,【50】ママの抱き心地が忘れられないハムスター,コレット,https://youtu.be/9IBTXudz-5s,Oct 4 2024
-51,【51】お腹が空いてたまらないハムスター,カフェオレ,https://youtu.be/A8molwrwzb8,Oct 11 2024
-52,【52】ママのことが心配なハムスター,まどれーふ,https://youtu.be/9sC-H7QMo1o,Nov 1 2024
-53,【53】愉快な仲間たちに入れなかったハムスター,くれーぷ,https://youtu.be/AVum256rWtM,Nov 8 2024
-54,【54】妹とパパの不仲に心を痛めるハムスター,ソイラテ,https://youtu.be/_3cgoEFYgpM,Nov 22 2024
-55,【55】ママと比べて落ち込むハムスター,コンパナ,https://youtu.be/uoGiTBeXJMo,Nov 29 2024
-56,【56】自称カリスマ美容師のハムスター,ロッシェ,https://youtu.be/N8_M8AAc4LE,Dec 6 2024
-57,【56】速さを主張するハムスター,らすく,https://youtu.be/R-LQeEaB_uw,Dec 27 2024
-58,【57】正月太りしちゃったハムスター,ぷらりね,https://youtu.be/p9VFBANsuP8,Jan 3 2025
-59,【58】けしからん福袋を買い占めたいハムスター,カフェモカ,https://youtu.be/ON57hu_wQNo,Jan 10 2025
-60,【59】最近の子がおでぶ過ぎる件を嘆くハムスター,しふぉん,https://youtu.be/F-zF6tCpsZk,Jan 17 2025
-61,【60】福袋を探して三千里のハムスター,フラン,https://youtu.be/jipzDdvKH3k,Jan 24 2025
-62,【61】バインバインになりたいハムスター,トリュフ,https://youtu.be/-vh4Qyg1sSc,Jan 31 2025
-63,【62】生まれ変わっても弟が可愛すぎるハムスター,カフェモカ,https://youtu.be/j-qxVdzPtr8,Feb 21 2025
-64,【63】勝ち残るために変身したいハムスター,ぱるふぇ,https://youtu.be/mdEAqMoqfLU,Mar 7 2025
-65,【64】しゅくれ先生はどこですか？なハムスター,カフェモカ,https://youtu.be/rlXcAVZkRJY,Apr 1 2025
-66,【65】おちおち休んでられないハムスター,しゅくれ,https://youtu.be/ngObUo6zC3o,Apr 3 2025
-67,【66】名前を継がせたいハムスター,びち太,https://youtu.be/Bl-q02a8Y94,Apr 4 2025
-68,【67】ぱいぱいネームなハムスター,ぱいこ,https://youtu.be/gmqoNcG2Cbg,Apr 18 2025
-69,【68】風評被害に合ったハムスター,アマレッティ,https://youtu.be/gX3N5M8Am9Y,May 16 2025
-70,【69】いたずら描きしたいハムスター,すふれ,https://youtu.be/8g5NqBy6oaw,May 23 2025
-71,【70】夜な夜な悩めるハムスター,フレジェ,https://youtu.be/QZvq28QazLU,Jun 6 2025
-72,【71】アイデンティティクライシスなハムスター,ぱるふぇ,https://youtu.be/lZKmA-B72CE,Jun 13 2025
-73,【72】ぼぼぼ僕はつつつ強いんだぞなハムスター,らすく,https://youtu.be/l2onhBHk6GY,Jun 20 2025
-74,【73】おちりがつかめないハムスター,こった,https://youtu.be/g339lpoXnlk,Jul 11 2025
-75,【74】ねむねむ族に対抗するハムスター,カフェモカ,https://youtu.be/HAs3X2r1E70,Jul 18 2025
-76,【75】たまたまが手持ち無沙汰なハムスター,ブラウニー,https://youtu.be/0T1HjNuXOrE,Jul 25 2025
-77,【76】本日ババアになったハムスター,コレット,https://youtu.be/w7fdqjQXyPk,Aug 1 2025
-78,【77】美意識高い系お年頃のハムスター,ことん,https://youtu.be/81XFcUSCJxE,Aug 8 2025
-79,【78】お盆だから弟に会いに来たハムスター,カフェモカ,https://youtu.be/zOGi_JtOLmI,Aug 15 2025
-80,【79】押し寄せるおやじーずハムスター,おやじーず,https://youtu.be/hfxsnDLpUh8,Aug 22 2025
-81,【80】跳びたいハムスター,ぱんな,https://youtu.be/Ah4yvWy4fsg,Aug 29 2025
-82,【81】パパが嫌いになりそうなハムスター,ブラお,https://youtu.be/whgk61MyT7A,Sep 5 2025
-83,【82】算数が苦手になりそうなハムスター,ぴちる,https://youtu.be/W5kAV1AdPlQ,Sep 12 2025
-84,【83】パパと妹の関係が心配なハムスター,ソイラテ,https://youtu.be/Vrp5KwaxklU,Sep 19 2025
-85,【84】療養してたハムスター,しゅくれ,https://youtu.be/CuQK-XqvjnI,Sep 26 2025
-86,【85】でかく強くなりたいハムスター,コンパナ,https://youtu.be/gPg0CIqqRLo,Oct 3 2025
-87,【86】ママを消臭してほしいハムスター,ぴちる,https://youtu.be/gPg0CIqqRLo,Oct 17 2025
-88,【87】息子がむかつくハムスター,すふれ,https://youtu.be/l9601QMlfzs,Oct 24 2025`;
+    const regularCsvData = `1,【2026】あけましておめでとうございます！今年もよろしくお願いいたします～ジャンガリアンハムスター,https://youtu.be/kdKR2YihyQY,2026-01-01
+2,【ブルトンヌママ】ママ早くもお疲れ気味！？～ジャンガリアンハムスター,https://youtu.be/PNdKV7ygZYc,2026-01-07
+3,【プレミア配信】はむはむレース2026予想戦～34匹の選手紹介～ジャンガリアンハムスター,https://youtu.be/9aDUGKg-lNM,2026-01-10
+4,衝撃事実に驚きが止まらない～1年4ヶ月越しの真実～ジャンガリアンハムスター,https://youtu.be/N1DT2AN47r0,2026-01-11
+5,【プレミア公開】そわトンヌの赤ちゃん、命名式！名前がつきました（生後24～25日）～ジャンガリアンハムスター,https://youtu.be/N2yiFYVuaso,2026-01-14
+6,【ブルトンヌの赤ちゃん】見えない！赤ちゃんを隠しちゃうママ（生後6～7日目）,https://youtu.be/NoXnnj8XBto,2026-01-18
+7,【ブルトンヌママ】もぐもぐしてる！？活発になってきた赤ちゃん（生後8日目）～ジャンガリアンハムスター,https://youtu.be/RPiKeeEPvdQ,2026-01-21
+8,【トリュフ赤ちゃん】17日目、体重測定！並びます！～ジャンガリアンハムスター,https://youtu.be/7CsdGMUK6C0,2026-01-25
+9,巣立ち～針金だった僕を、ここまで育ててくれてありがとう～ジャンガリアンハムスター,https://youtu.be/fO7nTqzETvw,2026-01-28
+10,【プレミア配信】はむはむレース2026予選～34匹のハムスターが最速の座をかけて戦う40分！,https://youtu.be/nKxt7y-c2tc,2026-01-31
+11,【お迎え】全く動かない！？顔面つよつよハムスターが天使すぎる👼💓～はむチラ史上激レアな女の子～,https://youtu.be/aaerJoXh0VI,2026-02-04
+12,【ブルトンヌママ】赤ちゃんたちがぷるぷる動き回る幸せな光景（生後9日目）～ジャンガリアンハムスター,https://youtu.be/19hak-aS71g,2026-02-08
+13,【ご報告】仲良し母娘たちの別居ラッシュ～多頭飼育の現実と難しさ～ジャンガリアンハムスター,https://youtu.be/3m7xLou7wI8,2026-02-11
+14,【ブルトンヌママ】ついになってしまった･･･！恐れていた○○○（生後10日目）～ジャンガリアンハムスター,https://youtu.be/zsAVaVbuG48,2026-02-15
+15,【秘蔵映像】カップアイストリプル！1歳半を記念して、4兄弟姉妹の可愛すぎるわちゃわちゃお食事タイム（生後29日目）～ジャンガリアンハムスター,https://youtu.be/0TDbxPl25ag,2026-02-18
+16,びち太の公式MV「Bichita's Genesis」～くらえ、びち太だよ！,https://youtu.be/3Pcw_EY0GN4,2026-02-19
+17,母から娘へ、そして空へ～ジャンガリアンハムスター,https://youtu.be/EZiQodOTtwg,2026-02-22
+18,【眠れない夜に】びち太の数え歌（short ver.）,https://youtu.be/ViM8Ml6tifo,2026-02-23
+19,空の下の約束～忘れないで、笑ってて,https://youtu.be/UwU9f1DjnCE,2026-02-24
+20,【ご報告】1歳を前にして突然の病～ジャンガリアンハムスター,https://youtu.be/c9VjUbbai80,2026-02-25
+21,びち太の数え歌ーlong ver.ー眠れない夜に見てください、悪夢が見れます～ジャンガリアンハムスター,https://youtu.be/I72e2OmiQ08,2026-02-28
+22,【コレットママ】もうすぐ巣分け！七夕ベイビーたちの愛くるしい日常の詰め合わせ（生後30日目）～ジャンガリアンハムスター,https://youtu.be/Vn0YPVgtOx4,2026-03-01
+23,【コレットママ】顔面つよつよな可愛すぎる赤ちゃんを堪能する回。ぷらりねちゃんの個性爆発（生後30日目②）～ジャンガリアンハムスター,https://youtu.be/g8Ti2Nc62Mc,2026-03-04
+24,僕の方が変態だ　byくれーぷ,https://youtu.be/P8W8Wh28k40,2026-03-07
+25,【リコッタ赤ちゃん】生後17日目、ぷくぷくに育ったよ！体重測定～ジャンガリアンハムスター,https://youtu.be/psn4QBmHH6w,2026-03-08
+26,兄弟が交わした、空の下の約束,https://youtu.be/Qeqj6TJQlKk,2026-03-10
+27,【コレットママ】性格が出るご飯タイムと「あのハム」との対面。巣分けまでカウントダウン！（生後30日目③）～ジャンガリアンハムスター,https://youtu.be/blrb8IFqe8w,2026-03-11
+28,【祝！1歳】7兄弟姉妹の生後間もない赤ちゃん時代から1歳の誕生日まで一挙公開！～ホワイトモカ＆トリュフの赤ちゃん～ジャンガリアンハムスター,https://youtu.be/ye3VqjNuDUo,2026-03-12
+29,【プレミア配信】ついに決勝戦！はむはむレース～ジャンガリアンハムスター35匹の頂点に立つ最速ハムは？,https://youtu.be/NRahx_wtzis,2026-03-14
+30,アマレッティ・ヤバレッティ～推すなら覚悟を,https://youtu.be/iUwFrTkJqdM,2026-03-15
+31,【悲報？】一人暮らしを始めたハムスター、回し車や砂場と戦い、遺伝子に目覚めてしまう～ジャンガリアンハムスター,https://youtu.be/xHFlgGYWQ3Q,2026-03-17
+32,【最終回】七夕ベイビーの巣立ち、1歳8ヶ月になった今～ジャンガリアンハムスター,https://youtu.be/-Xnnyxmilrg,2026-03-18
+33,【ハムスター】夜になると豹変！？距離感バグり気味な兄弟、「おやつ争奪戦」と「夜のテンション」が極端すぎる件,https://youtu.be/a4SZG4rBZYQ,2026-03-19
+34,【ブルトンヌの赤ちゃん】祝・全員開眼！生後11日目のジャンガリアンハムスターの赤ちゃんたちが可愛すぎる✨️,https://youtu.be/3opETysv5Hc,2026-03-22
+35,【ねむりーの】まだそこにいる、まだそこにいて～ジャンガリアンハムスター,https://youtu.be/k3-5sYhC8G0,2026-03-25
+36,【衝撃の体格差】ハムスター1匹分デカいお嫁さん。お見合いの行方が不安…！？～ジャンガリアンハムスター,https://youtu.be/w3vaFhxeO-E,2026-03-29
+37,【重大発表】ついに「フタパカファイブ（5）」結成！全宇宙へフタパカ道を布教します,https://youtu.be/eraTk_Wm0sE,2026-04-01
+38,【爽やかに最低】シゴデキ遺伝子を即注入☆byブラウニー,https://youtu.be/5ZdqMT3xdIM,2026-04-04
+39,【トリュフ赤ちゃん】パパやおじさんたちとご対面！整列しまくり、砂場でぎゅうぎゅうな赤ちゃんたち（生後18日目）～ジャンガリアンハムスター,https://youtu.be/QU5dXWO7NwM,2026-04-05
+40,【婿＆嫁の近況報告】全然女の子に興味がない！？ハム界のBL（？）疑惑が急浮上。ガーリック臭はダメですか？,https://youtu.be/33h9_Bdqk0w,2026-04-08
+41,【トリュフ赤ちゃん】見分け難度マックスなブルサファ勢（生後20日目）～ジャンガリアンハムスター,https://youtu.be/kclrqr_odN0,2026-04-12
+42,【アーモンド＆ふるりのお見合い】塩対応すぎて。お見合い相手を変えたらどうなる？検証してみた～え？私の魅力なさすぎ？～ジャンガリアンハムスター,https://youtu.be/PPsAZXksee0,2026-04-15
+43,【ハムスターソング】巣立ちの朝 byとわれ,https://youtu.be/pOPqL91Se_c,2026-04-19
+44,【ハムスター】女子のアピールを完全スルーする兄弟…夜になったら大興奮でカオス,https://youtu.be/W_4mFAqjxLg,2026-04-20
+45,お兄ちゃん1歳9ヶ月の今と昔～動かなすぎて餅,https://youtu.be/UPsbRjwKtlM,2026-04-21
+46,【サイズ差1.5倍】デカい女の子に果敢に挑むハムスターの婚活4連戦！～ジャンガリアンハムスター,https://youtu.be/Nc_IqHRRYVA,2026-04-22
+47,【婚活の末に】体格差なんて関係ない！？岩のように動じない彼女に猛アタック！おんぶされてもめげない姿が健気すぎる～ジャンガリアンハムスター,https://youtu.be/1v7K_jOdBJI,2026-04-26
+48,【悲報】お見合い中に寝落ち！？やる気なしおのアーモンドに困惑するふるり【ジャンガリアンハムスター】,https://youtu.be/y8gzyoWmUe4,2026-04-29
+49,【毛色講座】第1回 実はこんなに種類がある！ジャンガリアンの毛色の基本と5つの要素【ジャンガリアンハムスターの毛色講座】,https://youtu.be/wsOzWKXF1n8,2026-05-02
+50,【サイズ差ペアのその後】13日間の空白が生んだ悲劇…サイズ差30g超え！キャラメリゼ山の登頂に果敢に挑む！,https://youtu.be/opyVC3O75GY,2026-05-06
+51,【毛色講座】第2回：ジャンガリアンの見た目はどう決まる？〜全体の仕組み〜,https://youtu.be/c8iDZgYSpyo,2026-05-09
+52,【お見合い大惨事】奥手すぎるアーモンドに、ついにふるりの怒りが爆発！？～ジャンガリアンハムスター,https://youtu.be/eD_VhzuBJtw,2026-05-10
+53,また新たなフタパカ族が･･･,https://youtu.be/b7YImyOg_lU,2026-05-11
+54,これはもしや･･･！？広がるサイズ差に差し込む一縷の光,https://youtu.be/LQqXe6D3UhE,2026-05-13
+55,【お迎え】生後2ヶ月のジャンガリアン。ホワイトモカパイド？不思議な毛色の、動きやばやばな怪しいハムスター,https://youtu.be/cczbaEpQ7gA,2026-05-14
+56,【アーモンド＆ふるりのお見合い】終わらないメンテ、痺れを切らすふるり。シゴデキ遺伝子の覚醒はいつ！？,https://youtu.be/usqRXvkHKTA,2026-05-17
+57,【アーモンド＆ふるり】おんぶと山登りを繰り返した末に、同居始めました～ジャンガリアンハムスター,https://youtu.be/pZ4-_It1mXg,2026-05-20
+58,増量が止まらない妻たち。妊娠してるのか、してないのか。妊活の行く末は果たして【アーモンド＆ふるり/とわれ＆キャラメリゼ】～ジャンガリアンハムスター,https://youtu.be/wNRnMFXOd2U,2026-05-24
+59,【ふるり＆キャラメリゼ】妊娠騒動の結末やいかに！？～ジャンガリアンハムスター,https://youtu.be/dxncDOapfSY,2026-05-27
+60,【ブルトンヌ赤ちゃん】初めての冒険（生後12日目）～ジャンガリアンハムスター,https://youtu.be/0PDtQg6tUVg,2026-05-31
+61,【ブルトンヌママ】緊急事態。母ハムスターが大怪我。命の危機と迫られる「育児中断」（生後13日目）～ジャンガリアンハムスター,https://youtu.be/cUMYNVIj9lA,2026-06-03
+62,【祝】苦難を乗り越え、七夕ベイビーが1歳11ヶ月になりました～ジャンガリアンハムスター,https://youtu.be/8Fj3tmlyRAw,2026-06-07
+63,【ご報告】妊娠・出産の可能性があったハムスター「ふるり」に起きた命の危機と、現在の様子について,https://youtu.be/0PHnJgcTEaE,2026-06-10
+64,【祝】生きられるかわからなかった赤ちゃんたちが迎えたハーフバースデー！生後17日目時点と今の体重を徹底比較～ジャンガリアンハムスター,https://youtu.be/MVIDOCdf_D4,2026-06-14
+65,【プチどすこい選手権】一番重いのは一体誰！？～ジャンガリアンハムスター,https://youtu.be/n4jdMJNiaKA,2026-06-17
+66,【お迎え】次世代のママ？おちりが美味しそうな女の子をお迎えしました,https://youtu.be/voqYyCPwRTg,2026-06-21
+67,【ご報告】解せぬことがありました。今後の繁殖について①～ジャンガリアンハムスター,https://youtu.be/WAcJgFeKtJM,2026-06-24
+68,【ご報告②】気持ちを持ち直した矢先、青天の霹靂な事態がありました。これからの繁殖について～ジャンガリアンハムスター,https://youtu.be/SSHpIQBLVVw,2026-06-28
+69,【エンドレス追いかけっこ】夜な夜な大運動会を開催する兄弟の1日に密着！～ジャンガリアンハムスター,https://youtu.be/KsdldsLHXaw,2026-07-01
+70,【ぱんけーきママ】体重測定（生後16～17日目）～ジャンガリアンハムスター,https://youtu.be/5ci2f_8vmvA,2026-07-05
+71,【お迎え】次世代をつなぐ希望の光、新しいお嫁さんをお迎えしました！～ジャンガリアンハムスター,https://youtu.be/0mCt4p0yhWI,2026-07-08
+72,【はむはむ総選挙2026開幕】全93匹がついに集結！可愛いで殴り合う、ハムスターの人気投票、ついに開幕～ジャンガリアンハムスター,https://youtu.be/FigcHPS3Efg,2026-07-11
+73,臨時ニュースをお伝えします～ジャンガリアンハムスター,https://youtu.be/j5oyS-gKtV4,2026-07-13
+74,【生後0日目何匹生まれた？】出産にいたるまでと、生まれたてホヤホヤの赤ちゃん（ネージュママ）～ジャンガリアンハムスター,https://youtu.be/vpD6o6SdJ5k,2026-07-15
+75,【ネージュママ】赤ちゃんこぼれ放題！いい感じに雑な育児（生後1～2日目）,https://youtu.be/QqLaGAcdYOc,2026-07-19
+76,【ネージュママ】赤ちゃん放置！適度に休みます（生後2～3日目）～ジャンガリアンハムスター,https://youtu.be/4iPj-bWfwME,2026-07-22
+77,【らりまーママ】実は赤ちゃん、生まれてました。妊娠経過～生後2日目まで（ジャンガリアンハムスター）,https://youtu.be/tJ_qg2j0n9Y,2026-07-26
+78,【らりまーママ】規格外の大きさ！でっかい赤ちゃん。仲良し兄弟か、BL兄弟か～ジャンガリアンハムスター,https://youtu.be/FahwOE2oL_k,2026-07-29
+79,【らりまー赤ちゃん】まさかの毛色判明。激アツ展開に感動の嵐！！（生後6～7日目）～ジャンガリアンハムスター,https://youtu.be/edA82_eaQ38,2026-08-01
+80,【ネージュママ】11匹の赤ちゃん零れ放題！ママ、回収してー（生後4日目）～ジャンガリアンハムスター,https://youtu.be/Tp1e2CtBSE4,2026-08-02
+81,実は3匹の子とお別れしていました～ジャンガリアンハムスター,https://youtu.be/66AUEVK6fnc,2026-08-05
+82,【らりまーママ】デカすぎる！赤ちゃん測定会＆クリーミーラインサファイアの背中の線が茶色い謎に迫る！（生後7日目）～ジャンガリアンハムスター,https://youtu.be/M__TK1lMMnU,2026-08-09
+83,【ネージュ＆らりまー】13匹の赤ちゃんに名前がつきました！～命名式～ジャンガリアンハムスター,https://youtu.be/9yqAUzTJCN8,2026-08-12
+84,【ネージュママ】11匹の赤ちゃん巣分け、新天地へ（生後33日目）～ジャンガリアンハムスター,https://youtu.be/82xoiZtCS-8,2026-08-15
+85,【ネージュママ】ハムスターの赤ちゃん、散乱事件多発中！赤ちゃん、すくいます（生後5～6日目）～ジャンガリアンハムスター,https://youtu.be/QRa1tboTEMw,2026-08-16
+86,【ネージュママ】赤ちゃんは踏んで育てます（生後7～8日目）,https://youtu.be/jrciGI4NVpk,2026-08-19
+87,【らりまーママ】〈衝撃映像〉大脱走！スプーンから溢れるでかすぎる赤ちゃん（生後8～9日目）～ジャンガリアンハムスター,https://youtu.be/E82AU_0NSwc,2026-08-23
+88,【ネージュママ】固形物を食べ始めた、溢れ出す赤ちゃん。さすがに手狭になったのでお引っ越ししました（生後9～10日目）～ジャンガリアンハムスター,https://youtu.be/AiHRhoifUMU,2026-08-26
+89,【らりまーママの赤ちゃん】おでぶりんたち旅立ちのとき。巣分けしました（生後34日目）～ジャンガリアンハムスター,https://youtu.be/2m_lmtWnQig,2026-08-27
+90,【らりまー赤ちゃん】ママ奮闘！びちびち脱走が止まらない！（生後10日目）～ジャンガリアンハムスター,https://youtu.be/nJs6UvP8axU,2026-08-30
+91,【ネージュ生後11日目】目開いたよ！でもまだまだ授乳中。赤ちゃん、引きずって歩きます～ジャンガリアンハムスター,https://youtu.be/oht6yMzeO70,2026-09-02
+92,プレミア公開【祝！5周年】ジャンガリアンはどれくらい同居できる？兄弟姉妹、母娘、同居継続ランキング！～数字で振り返る、アニバーサリー～ジャンガリアンハムスター,https://youtu.be/9J_cpnzJwEI,2026-09-06
+93,【らりまー赤ちゃん】ママvs赤ちゃん。まだお出かけは許しません！開眼とバックドロップと体重測定（生後11日目）～ジャンガリアンハムスター,https://youtu.be/bEdAuHEQ0uA,2026-09-09
+94,【トリュフベイビー】1才半になりました！これまで伝えられなかった色々をご報告します～ジャンガリアンハムスター,https://youtu.be/B9gZc5pxr0A,2026-09-12
+95,【祝2歳】一大勢力を築いた分家の長と、孫嫁と張り合う本家の嫁が、2歳になりました～ジャンガリアンハムスター,https://youtu.be/UpzdugDJtcc,2026-09-13
+96,【こったくん】突然、危険な状態へ。戦い抜いた1歳半の誕生日～ジャンガリアンハムスター,https://youtu.be/deFSLqUX-3s,2026-09-16
+97,【作業用BGM】Hamster Cafe Music ｜勉強・仕事・読書のおともに｜ハムスターと過ごす1時間,https://youtu.be/afiFfkjfHrU,2026-09-19
+98,【ネージュママ】11匹の赤ちゃんを育てきる戦略！疲れてきたので家出します（生後12日目）～ジャンガリアンハムスター,https://youtu.be/oLvLSGqKxDc,2026-09-20
+99,【らりまーママ】終わりなき戦い。諦めません、大人になるまでは（生後12日目）～ジャンガリアンハムスター,https://youtu.be/RpgGlf6S2zs,2026-09-23
+100,【ハムスターソング】年の差 婚サイズ差 格差婚（byフラン）～ジャンガリアンハムスター,https://youtu.be/7G-60PTWlH0,2026-09-24
+101,【七夕ベイビー】またいつか会えますように～ジャンガリアンハムスター,https://youtu.be/GZbf7Qt8MJ4,2026-10-04
+102,2歳3ヶ月なりました～最後に残された七夕ベイビー～ジャンガリアンハムスター,https://youtu.be/EdKqfnMV1x8,2026-10-07
+103,【ネージュママ】総勢11匹！天使すぎる赤ちゃんハムスターたちが初めての部屋んぽで大渋滞！肝っ玉母ちゃんネージュの豪快授乳も炸裂（生後13日目）～ジャンガリアンハムスター,https://youtu.be/d85dtQ1C8eA,2026-10-11
+104,【ネージュママ】両手からあふれる命…！11匹の赤ちゃんハムスター全員で「手乗り」に挑戦した結果（生後14日目）～ジャンガリアンハムスター,https://youtu.be/FSNAmbpZYBQ,2026-10-14
+105,【結果発表】はむはむ総選挙2026～全93匹のジャンガリアンハムスターが可愛いで殴り合った16日間,https://youtu.be/OFDVa9bju7I,2026-10-17
+106,【ネージュママ】11匹の赤ちゃん、並びます（15日目①）～ジャンガリアンハムスター,https://youtu.be/jC5dKg3Lbc8,2026-10-21
+107,【ネージュママ】11匹のハムスターの赤ちゃんが奇跡の整列！性別判定にも挑戦…！（生後15日目②）,https://youtu.be/6rbOJ_QdQl8,2026-10-25
+108,【5匹のお嫁さん候補】次のお嫁さんは誰！？とわれのお見合い再チャレンジ！ドキドキの初顔合わせ～ジャンガリアンハムスター,https://youtu.be/l1AodvLhpII,2026-10-28
+109,【約40匹が大集合】ジャンガリアンハムスターのわちゃわちゃハロウィンパーティー！🎃,https://youtu.be/MfWpUu8d5NY,2026-10-31
+110,期間限定再演【超長編2時間8分】HAMSTER MUSIC PREMIERE LIVE vol.3『泣いて、笑って、肉。』〜10月31日に奇跡の31曲ハロウィン狂宴フェス〜【全曲オリジナル】,https://youtu.be/nRm49ZBvYBM,2026-10-31
+111,【おちりしか見えない肉食男子】出会って5分でおちりロックオン！とわれのシゴデキっぷりに、つい新曲できました～ジャンガリアンハムスター,https://youtu.be/3GyIkkwAaoU,2026-11-04
+112,【ネージュママ】11匹の赤ちゃん、初お掃除！待機中も可愛いさ溢れる！（生後16日目）～ジャンガリアンハムスター,https://youtu.be/uW-adOdkDVo,2026-11-08
+113,【ネージュ赤ちゃん】11匹の赤ちゃんハムスター、体重測定＆性別判定！パパとの初対面はまさかの展開に…？（17日目）～ジャンガリアンハムスター,https://youtu.be/XUytVDK3KKc,2026-11-12
+114,【ハムスター出産】出血と腫れにヒヤヒヤ…引きこもりママ「しゅけっと」が5匹の赤ちゃんを全力子育て！｜生後0〜2日目の成長記録,https://youtu.be/kfNS2-O6lDc,2026-11-15
+115,【ハムスター出産】引きこもりなしゅけっとママと、赤ちゃんの毛色予想（生後3～5日目）【ジャンガリアンハムスター】,https://youtu.be/Xzzpqb_WGMo,2026-11-18
+116,【しゅけっと赤ちゃん】兄弟におててで「あっちいけ！」やんちゃでムチムチな赤ちゃんハムスター（生後6～7日目）～ジャンガリアンハムスター,https://youtu.be/5uXYE4Pd9So,2026-11-23
+117,【しゅけっと赤ちゃん】箱入りすぎて性別判定できない！ふわふわになってきた赤ちゃんハムスター（生後8～10日目）～ジャンガリアンハムスター,https://youtu.be/ifMox_Lr4kE,2026-11-25
+118,【しゅけっと】おめめぱっちり！生後11日で全員開眼した、赤ちゃんハムスターの顔面が強すぎる…！（生後11～12日目）～ジャンガリアンハムスター,https://youtu.be/0jX2HHtq44U,2026-11-29
+119,【しゅけっとママ】赤ちゃんハムスター5匹を性別判定したら、まさかの「運命の構成」で激アツ！（生後21日目）～ジャンガリアンハムスター,https://youtu.be/1hwzDlOcyUU,2026-12-06
+120,【しゅけっとママ】おめめパッチリの赤ちゃんハムスター5匹が整列したら可愛いが渋滞…！おちりパラダイス＆ママの意外な行動も！（生後13日目）～ジャンガリアンハムスター,https://youtu.be/CRthgMeOq0s,2026-12-09
+121,【しゅけっとママ】名前発表！生後31日のハムスター赤ちゃん5匹の命名式。落ち着きゼロの問題児＆2倍速でもフリーズする次男が可愛すぎる【ジャンガリアンハムスター】,https://youtu.be/S1F2nUA1Mv8,2026-12-13`;
 
     // --- CSV Parse ---
     function parseCSV(csv, hasGuest = false) {
@@ -401,24 +358,16 @@
 
     // --- State ---
     const regularVideos = parseCSV(regularCsvData);
-    const shukureVideos = parseCSV(shukureCsvData, true);
     let regularVotes = [];
-    let shukureVotes = [];
     let isRegularOpen = false;
-    let isShukureOpen = false;
 
     // --- Elements ---
     const elRegularList = document.getElementById('regularVideoList');
-    const elShukureList = document.getElementById('shukureVideoList');
     const elRegularCount = document.getElementById('regularCount');
-    const elShukureCount = document.getElementById('shukureCount');
     const elRegularListText = document.getElementById('regularList');
-    const elShukureListText = document.getElementById('shukureList');
     const elBtnSubmit = document.getElementById('btnSubmit');
     const elPanelRegular = document.getElementById('panelRegular');
-    const elPanelShukure = document.getElementById('panelShukure');
     const elChevRegular = document.getElementById('chevRegular');
-    const elChevShukure = document.getElementById('chevShukure');
     const elBtnShareX = document.getElementById('btnShareX');
     const elBtnCopy = document.getElementById('btnCopy');
     const elCopyIcon = document.getElementById('copyIcon');
@@ -487,72 +436,6 @@
       }
     }
 
-    function renderShukureList() {
-      elShukureList.innerHTML = '';
-      for (const v of shukureVideos) {
-        const row = document.createElement('div');
-        row.className = 'flex items-start gap-3 p-3 hover:bg-pink-50 rounded-lg transition border border-gray-100';
-
-        const cb = document.createElement('input');
-        cb.type = 'checkbox';
-        cb.className = 'mt-1 w-5 h-5 text-pink-500 rounded focus:ring-pink-400 cursor-pointer flex-shrink-0';
-        cb.checked = shukureVotes.includes(v.no);
-        cb.disabled = !shukureVotes.includes(v.no) && shukureVotes.length >= 3;
-        cb.addEventListener('change', () => {
-          const idx = shukureVotes.indexOf(v.no);
-          if (idx >= 0) shukureVotes.splice(idx, 1);
-          else if (shukureVotes.length < 3) shukureVotes.push(v.no);
-          updateShukure();
-          renderShukureList();
-        });
-        row.appendChild(cb);
-
-        const info = document.createElement('div');
-        info.className = 'flex-1 min-w-0';
-
-        const top = document.createElement('div');
-        top.className = 'flex items-start gap-2 mb-1';
-
-        const badge = document.createElement('span');
-        badge.className = 'bg-pink-500 text-white text-xs font-bold px-2 py-1 rounded flex-shrink-0';
-        badge.textContent = 'No.' + v.no;
-        top.appendChild(badge);
-
-        const link = document.createElement('a');
-        link.href = v.url;
-        link.className = 'text-xs md:text-sm font-medium text-gray-800 hover:text-pink-600 transition break-words';
-        link.textContent = v.title;
-        link.addEventListener('click', (e) => {
-          e.preventDefault();
-          pendingYoutubeUrl = v.url;
-          youtubeModal.style.display = 'flex';
-        });
-        top.appendChild(link);
-
-        info.appendChild(top);
-
-        const details = document.createElement('div');
-        details.className = 'text-xs text-gray-500 flex items-center gap-2 flex-wrap';
-        
-        const guestSpan = document.createElement('span');
-        guestSpan.textContent = '来訪ハム: ' + v.guest;
-        details.appendChild(guestSpan);
-        
-        const dot = document.createElement('span');
-        dot.textContent = '•';
-        details.appendChild(dot);
-        
-        const dateSpan = document.createElement('span');
-        dateSpan.textContent = '公開日: ' + v.date;
-        details.appendChild(dateSpan);
-        
-        info.appendChild(details);
-
-        row.appendChild(info);
-        elShukureList.appendChild(row);
-      }
-    }
-
     // --- Update UI ---
     function updateRegular() {
       const sorted = [...regularVotes].sort((a, b) => parseInt(a) - parseInt(b));
@@ -563,18 +446,6 @@
       } else {
         elRegularListText.classList.add('hidden');
         elRegularListText.textContent = '';
-      }
-    }
-
-    function updateShukure() {
-      const sorted = [...shukureVotes].sort((a, b) => parseInt(a) - parseInt(b));
-      elShukureCount.textContent = sorted.length + '/3票';
-      if (sorted.length) {
-        elShukureListText.classList.remove('hidden');
-        elShukureListText.textContent = '投票番号: ' + sorted.join(', ');
-      } else {
-        elShukureListText.classList.add('hidden');
-        elShukureListText.textContent = '';
       }
     }
 
@@ -593,37 +464,15 @@
       }
     }
 
-    function toggleShukure() {
-      isShukureOpen = !isShukureOpen;
-      const btnText = document.querySelector('#btnToggleShukure span:first-child');
-      if (isShukureOpen) {
-        elPanelShukure.classList.remove('hidden');
-        elChevShukure.textContent = '▲';
-        btnText.textContent = 'しゅくれの部屋一覧を閉じる';
-      } else {
-        elPanelShukure.classList.add('hidden');
-        elChevShukure.textContent = '▼';
-        btnText.textContent = 'しゅくれの部屋一覧を開く';
-      }
-    }
-
     // --- Share & Copy ---
     function handleShareX() {
       const regularText = regularVotes.sort((a, b) => parseInt(a) - parseInt(b)).join(', ') || 'なし';
-      const shukureText = shukureVotes.sort((a, b) => parseInt(a) - parseInt(b)).join(', ') || 'なし';
       
       let shareText = '#はむチラMVP に投票したよ！\n\n';
       
       // 投票内容を表示
-      if (regularVotes.length > 0 || shukureVotes.length > 0) {
-        shareText += '【投票内容】\n';
-        if (regularVotes.length > 0) {
-          shareText += `📺通常動画: ${regularText}\n`;
-        }
-        if (shukureVotes.length > 0) {
-          shareText += `🎀しゅくれの部屋: ${shukureText}\n`;
-        }
-        shareText += '\n';
+      if (regularVotes.length > 0) {
+        shareText += `【投票内容】\n📺No. ${regularText}\n\n`;
       }
       
       shareText += 'みんなも投票してみてね！\n';
@@ -637,20 +486,12 @@
 
     function handleCopy() {
       const regularText = regularVotes.sort((a, b) => parseInt(a) - parseInt(b)).join(', ') || 'なし';
-      const shukureText = shukureVotes.sort((a, b) => parseInt(a) - parseInt(b)).join(', ') || 'なし';
       
       let copyText = '#はむチラMVP に投票したよ！\n\n';
       
       // 投票内容を表示
-      if (regularVotes.length > 0 || shukureVotes.length > 0) {
-        copyText += '【投票内容】\n';
-        if (regularVotes.length > 0) {
-          copyText += `📺通常動画: ${regularText}\n`;
-        }
-        if (shukureVotes.length > 0) {
-          copyText += `🎀しゅくれの部屋: ${shukureText}\n`;
-        }
-        copyText += '\n';
+      if (regularVotes.length > 0) {
+        copyText += `【投票内容】\n📺No. ${regularText}\n\n`;
       }
       
       copyText += 'みんなも投票してみてね！\n';
@@ -671,7 +512,7 @@
 
     // --- Submit ---
     async function submitVotes() {
-      if (!regularVotes.length && !shukureVotes.length) {
+      if (!regularVotes.length) {
         alert('少なくとも1票は投票してください');
         return;
       }
@@ -692,7 +533,7 @@
       
       const payload = {
         regularVotes: [...regularVotes].sort((a, b) => parseInt(a) - parseInt(b)).join(', '),
-        shukureVotes: [...shukureVotes].sort((a, b) => parseInt(a) - parseInt(b)).join(', '),
+        shukureVotes: '',
         handleName: handleName
       };
 
@@ -701,7 +542,7 @@
       elBtnSubmit.disabled = true;
 
       try {
-        const res = await fetch('https://script.google.com/macros/s/AKfycbzFHT8DBwlJBYpopEvYe-ZXTveimFvrRU1plODlHdCPmdRx-d7VZu41--DxKPgZnSeM6A/exec', {
+        const res = await fetch('https://script.google.com/macros/s/AKfycbzDxplosyjjH3cgCXnyeTOmaWnaK3fnMRbVAk_7x-_TelAPSqQfnMMxH1pcH-YbYLw/exec', {
           method: 'POST',
           headers: { 'Content-Type': 'text/plain;charset=utf-8' },
           body: JSON.stringify(payload)
@@ -729,20 +570,19 @@
           
           setTimeout(() => {
             regularVotes = [];
-            shukureVotes = [];
             elHandleName.value = '';
             updateRegular();
-            updateShukure();
             renderRegularList();
-            renderShukureList();
             elBtnSubmit.textContent = '投票する';
             elBtnSubmit.disabled = false;
           }, 800);
         } else {
-          throw new Error(result.message || '投票に失敗しました');
+          const err = new Error(result.message || '投票に失敗しました');
+          err.fromServer = true;
+          throw err;
         }
       } catch (e) {
-        alert('❌ 送信に失敗しました。もう一度お試しください。');
+        alert(e.fromServer ? '❌ ' + e.message : '❌ 送信に失敗しました。もう一度お試しください。');
         elBtnSubmit.textContent = oldText;
         elBtnSubmit.disabled = false;
       }
@@ -750,7 +590,6 @@
 
     // --- Event Listeners ---
     document.getElementById('btnToggleRegular').addEventListener('click', toggleRegular);
-    document.getElementById('btnToggleShukure').addEventListener('click', toggleShukure);
     elBtnShareX.addEventListener('click', handleShareX);
     elBtnCopy.addEventListener('click', handleCopy);
     elBtnSubmit.addEventListener('click', submitVotes);
@@ -778,9 +617,7 @@
 
     // --- Initialize ---
     renderRegularList();
-    renderShukureList();
     updateRegular();
-    updateShukure();
   </script>
 </body>
 </html>
